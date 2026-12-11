@@ -7,4 +7,6 @@ mkdir -p docs
 javadoc -d docs -windowtitle "Grocery Management System" GroceryManagementSystem.java
 
 
+
+
 echo "Javadoc successfully generated in the docs/ folder."
